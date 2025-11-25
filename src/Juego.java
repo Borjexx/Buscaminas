@@ -17,6 +17,7 @@ public class Juego {
         Pantalla.mostrarTableros(tablero,tableroMinas);
         int contador=15;
         int opcion;
+        //Falta comprobar cuando gana
         for(int i=0;i<10;i++) {
             System.out.println("Minas restantes: "+contador);
             System.out.println("Quieres revelar una casilla o marcar una bomba?");
